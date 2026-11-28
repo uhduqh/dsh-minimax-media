@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MiniMax media",
+    "description": "Generate images and videos with MiniMax models from chat. Requires a MiniMax API key saved in Settings > MiniMax media.",
+    "detail": "docs/DETAIL.md"
+  }
+}

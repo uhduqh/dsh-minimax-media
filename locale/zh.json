@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MiniMax 图像与视频",
+    "description": "在对话里用 MiniMax 模型生成图片和视频。需要在「设置 → MiniMax 图像与视频」里保存 MiniMax API Key。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

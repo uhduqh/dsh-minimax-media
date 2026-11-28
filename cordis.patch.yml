@@ -1,0 +1,4 @@
+- insert:
+    - id: minimax-media
+      name: 'dsh-minimax-media'
+      config: {}

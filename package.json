@@ -4,7 +4,15 @@
   "description": "MiniMax image and video generation tools for DeepSeek Harness.",
   "type": "module",
   "license": "MIT",
-  "author": "dsh-minimax-media contributors",
+  "author": "uhduqh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uhduqh/dsh-minimax-media.git"
+  },
+  "homepage": "https://github.com/uhduqh/dsh-minimax-media#readme",
+  "bugs": {
+    "url": "https://github.com/uhduqh/dsh-minimax-media/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
